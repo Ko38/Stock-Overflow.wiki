@@ -10,10 +10,10 @@ The project Stock Overflow is a clone of Stack Overflow which allows users to po
     * Users can search for questions
 4. Upvote / Downvote Answer
     * Users can upvote or downvote an answer
-5. Comment on Questions / Answers
-    * Users can comment
+5. Hosting on Heroku
+
 6. New account creation and login
     * Users can sign up, sing in, sign out
-7. Profile
-    * Each user has a profile page showing its info
+7. Production README
+
 
