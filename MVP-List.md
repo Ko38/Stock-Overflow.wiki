@@ -3,6 +3,7 @@
 The project Stock Overflow is a clone of Stack Overflow which allows users to post questions mainly about code.
 
 # 1. Ask Questions
+
     * Logged in users can ask questions
     * The most recent posted question is on the homepage
     * All users can see questions
