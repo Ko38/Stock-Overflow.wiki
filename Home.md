@@ -1,6 +1,6 @@
 Welcome to the Stock-Overflow wiki
 
-Actual: [Stack Overflow](https://www.stackoverflow.com)
+Reference: [Stack Overflow](https://www.stackoverflow.com)
 
 
 * [MVP List](https://github.com/Ko38/Stock-Overflow/wiki/MVP-List)  
