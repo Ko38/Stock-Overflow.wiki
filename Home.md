@@ -3,9 +3,9 @@ Welcome to the Stock-Overflow wiki
 Actual: [Stack Overflow](https://www.stackoverflow.com)
 
 
-[MVP List](https://github.com/Ko38/Stock-Overflow/wiki/MVP-List)  
+* [MVP List](https://github.com/Ko38/Stock-Overflow/wiki/MVP-List)  
 
-[Schema](https://github.com/Ko38/Stock-Overflow/wiki/Schema)  
+* [Schema](https://github.com/Ko38/Stock-Overflow/wiki/Schema)  
 
-[Sample State](https://github.com/Ko38/Stock-Overflow/wiki/Sample-State)  
+* [Sample State](https://github.com/Ko38/Stock-Overflow/wiki/Sample-State)  
 
