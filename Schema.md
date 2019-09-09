@@ -1,6 +1,6 @@
 # Schema
 
-## Users
+## users
 
 | Column Name   |      Data Type      |  Details |
 |----------|:-------------:|------:|
@@ -12,8 +12,10 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-
-##  Posts
+* index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
+##  posts
 | Column Name   |      Data Type      |  Details |
 |----------|:-------------:|------:|
 | id |  integer | not null, primary key |
@@ -21,7 +23,9 @@
 | author_id | integer | not null, indexed, foreign key |
 | body | string | null |
 
-## Answers
+* author_id 
+
+## answers
 | Column Name   |      Data Type      |  Details |
 |----------|:-------------:|------:|
 | id |  integer | not null, primary key |
@@ -29,7 +33,7 @@
 | author_id | integer | not null, indexed, foreign key |
 | body | string | null |
 
-## Upvotes
+## upvotes
 | Column Name   |      Data Type      |  Details |
 |----------|:-------------:|------:|
 | id |  integer | not null, primary key |
@@ -38,7 +42,7 @@
 
 * Unique combination of user_id and post_id
 
-## Downvotes
+## downvotes
 | Column Name   |      Data Type      |  Details |
 |----------|:-------------:|------:|
 | id |  integer | not null, primary key |
