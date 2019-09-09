@@ -1,6 +1,6 @@
 
 # Sample State
-```json
+```javascript
 {
     entities: {
         posts: {
