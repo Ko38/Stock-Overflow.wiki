@@ -15,7 +15,7 @@
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
-##  posts
+##  questions
 | Column Name   |      Data Type      |  Details |
 |----------|:-------------:|------:|
 | id |  integer | not null, primary key |
@@ -30,32 +30,32 @@
 | Column Name   |      Data Type      |  Details |
 |----------|:-------------:|------:|
 | id |  integer | not null, primary key |
-| post_id |    integer   |   not null, indexed, foreign key |
+| question_id |    integer   |   not null, indexed, foreign key |
 | author_id | integer | not null, indexed, foreign key |
 | body | string | null |
 
-* index on post_id, author_id
+* index on question_id, author_id
 * author_id references users
-* post_id references posts
+* question_id references questions
 
 ## upvotes
 | Column Name   |      Data Type      |  Details |
 |----------|:-------------:|------:|
 | id |  integer | not null, primary key |
-| post_id |    integer   |   not null, indexed, foreign key |
+| question_id |    integer   |   not null, indexed, foreign key |
 | user_id | integer | not null, indexed, foreign key |
 
-* post_id references posts
+* question_id references questions
 * author_id references users
-* Unique combination of user_id and post_id
+* Unique combination of user_id and question_id
 
 ## downvotes
 | Column Name   |      Data Type      |  Details |
 |----------|:-------------:|------:|
 | id |  integer | not null, primary key |
-| post_id |    integer   |   not null, indexed, foreign key |
+| question_id |    integer   |   not null, indexed, foreign key |
 | user_id | integer | not null, indexed, foreign key |
 
-* post_id references posts
+* question_id references questions
 * author_id references users
-* Unique combination of user_id and post_id
+* Unique combination of user_id and question_id
