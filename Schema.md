@@ -23,7 +23,8 @@
 | author_id | integer | not null, indexed, foreign key |
 | body | string | null |
 
-* author_id 
+* author_id references users
+* index on author_id
 
 ## answers
 | Column Name   |      Data Type      |  Details |
@@ -33,6 +34,10 @@
 | author_id | integer | not null, indexed, foreign key |
 | body | string | null |
 
+* index on post_id, author_id
+* author_id references users
+* post_id references posts
+
 ## upvotes
 | Column Name   |      Data Type      |  Details |
 |----------|:-------------:|------:|
@@ -40,6 +45,8 @@
 | post_id |    integer   |   not null, indexed, foreign key |
 | user_id | integer | not null, indexed, foreign key |
 
+* post_id references posts
+* author_id references users
 * Unique combination of user_id and post_id
 
 ## downvotes
@@ -49,4 +56,6 @@
 | post_id |    integer   |   not null, indexed, foreign key |
 | user_id | integer | not null, indexed, foreign key |
 
+* post_id references posts
+* author_id references users
 * Unique combination of user_id and post_id
