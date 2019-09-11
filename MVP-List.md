@@ -7,7 +7,7 @@ The project Stock Overflow is a clone of Stack Overflow which allows users to po
    * Users cannot answer questions if not signed in
 ## 3. Ask Questions (09/11/2019)
    * Logged in users can ask questions
-   * The most recent posted question is on the homepage
+   * The most recent posted question is on top
    * All users can see questions
 ## 4. Answer Questions (09/12/2019)
    * Logged in users can answer questions
