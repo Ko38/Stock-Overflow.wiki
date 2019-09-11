@@ -19,7 +19,7 @@
 | Column Name   |      Data Type      |  Details |
 |----------|:-------------:|------:|
 | id |  integer | not null, primary key |
-| title |    string   |   not null, unique |
+| title |    string   |   not null |
 | author_id | integer | not null, indexed, foreign key |
 | body | string | null |
 
