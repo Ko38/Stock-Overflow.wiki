@@ -16,9 +16,9 @@ The project Stock Overflow is a clone of Stack Overflow which allows users to po
 ## 5. Search for Questions (09/13/2019)
    * Users can search for 
    * Questions with the most upvotes should be the first one shown
-## 6. Upvote / Downvote Answer (09/16/2019)
+## 6. Upvote / Downvote Answers and questions (09/16/2019)
    * Users can upvote or downvote an answer
-   * Users can regret or edit upvote/downvote
+   * Users can regret or edit their upvotes/downvotes
    * Users cannot both upvote and downvote an answer
 
 
